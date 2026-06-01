@@ -1,1 +1,1 @@
-# Algoritimos-de-ordena-o-Python
+# Algoritimos de Ordenação Python
