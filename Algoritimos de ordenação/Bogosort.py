@@ -15,7 +15,7 @@ def bogosort(lista):
     return lista, tentativas
 
 
-# 🔹 Lista aleatória com 10 números
+# Lista aleatória com 10 números
 lista = random.sample(range(1, 100), 11)
 
 print("Lista original:", lista)
